@@ -1,0 +1,19 @@
+# Draw & Guess — что должно быть установлено на компьютере.
+#
+# Это Node.js-проект: сами JS-библиотеки (NestJS, React, Socket.IO и т.д.)
+# устанавливаются автоматически командой `npm install` из package.json,
+# отдельно ставить их не нужно. Ниже — только системные требования.
+
+Node.js >= 20        # https://nodejs.org (LTS-версия), включает npm
+npm >= 10            # ставится вместе с Node.js, отдельно не нужен
+
+# Опционально — альтернативный запуск одной командой:
+Docker Desktop       # https://www.docker.com/products/docker-desktop
+
+# Опционально — чтобы играть с друзьями через интернет без своего сервера:
+cloudflared          # https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/
+# или ngrok          # https://ngrok.com/download
+
+# Проверить, что всё установлено:
+#   node -v   (должно быть v20 или новее)
+#   npm -v
